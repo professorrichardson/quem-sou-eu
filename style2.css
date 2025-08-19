@@ -1,0 +1,127 @@
+    :root {
+      --bg-color: #f0f0f0;
+      --container-bg: #fff;
+      --text-color: #333;
+      --highlight-color: #6C63FF;
+      --subtitle-color: #666;
+    }
+
+    body.dark {
+      --bg-color: #121212;
+      --container-bg: #1e1e1e;
+      --text-color: #f5f5f5;
+      --highlight-color: #bb86fc;
+      --subtitle-color: #bbbbbb;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background: var(--bg-color);
+      padding: 20px;
+      transition: background 0.3s ease, color 0.3s ease;
+    }
+
+    .toggle-btn {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      padding: 10px 16px;
+      background-color: var(--highlight-color);
+      color: white;
+      border: none;
+      border-radius: 20px;
+      cursor: pointer;
+      font-size: 14px;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 60px auto 30px;
+      background: var(--container-bg);
+      border-radius: 12px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      padding: 30px;
+      transition: background 0.3s ease, color 0.3s ease;
+    }
+
+    .perfil {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .perfil img {
+      width: 120px;
+      height: 120px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 3px solid var(--highlight-color);
+    }
+
+    .info-basica h1 {
+      font-size: 28px;
+      color: var(--text-color);
+    }
+
+    .info-basica p {
+      font-size: 16px;
+      color: var(--subtitle-color);
+    }
+
+    .sessao {
+      margin-top: 30px;
+    }
+
+    .sessao h2 {
+      font-size: 22px;
+      color: var(--highlight-color);
+      border-left: 5px solid var(--highlight-color);
+      padding-left: 10px;
+      margin-bottom: 10px;
+    }
+
+    .sessao ul {
+      list-style: none;
+      padding-left: 20px;
+    }
+
+    .sessao ul li::before {
+      content: "⭐";
+      margin-right: 8px;
+    }
+
+    .sessao ul li {
+      color: var(--text-color);
+      margin-bottom: 5px;
+    }
+
+    .sessao p {
+      color: var(--text-color);
+    }
+
+    .redes a {
+      margin-right: 10px;
+      color: var(--highlight-color);
+      text-decoration: none;
+    }
+
+    .redes a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 600px) {
+      .perfil {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .perfil img {
+        margin-bottom: 10px;
+      }
+    }
